@@ -41,4 +41,3 @@ class DAO:
                 cursor.close()
         finally:
             conn.close()
-

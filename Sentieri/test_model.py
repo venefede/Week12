@@ -9,4 +9,3 @@ for luogo in luoghi:
 model.crea_grafo() # Crea il grafo in model.grafo
 print(model.grafo)
 
-
