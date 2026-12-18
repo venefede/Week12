@@ -13,4 +13,3 @@ class Author:
 
    def __lt__(self, other):
        return self.author_id < other.author_id
-
